@@ -43,5 +43,5 @@ Cada projeto tem README detalhado, screenshot em ação e licença MIT.
 ### 📫 Onde me encontrar
 
 - **LinkedIn:** [hugo-sousa-901b2b342](https://www.linkedin.com/in/hugo-sousa-901b2b342)
-- **E-mail:** hugosousaprofessor@gmail.com
+- **E-mail:** hugosousa.dev@gmail.com
 - **Localização:** Brasília-DF
